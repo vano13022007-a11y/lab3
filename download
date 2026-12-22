@@ -1,6 +1,0 @@
-.DS_Store
-out/
-*.class
-~$*.docx
-data/address.csv
-data/address.xml
